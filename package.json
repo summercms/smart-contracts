@@ -23,7 +23,7 @@
     "chai": "^4.2.0",
     "chai-as-promised": "^7.1.1",
     "chai-bn": "^0.2.1",
-    "ethereum-waffle": "^3.0.2",
+    "ethereum-waffle": "^4.0.10",
     "solc": "^0.5.17"
   },
   "dependencies": {
